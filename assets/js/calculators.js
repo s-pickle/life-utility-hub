@@ -24,7 +24,12 @@
   var RENT_CREDIT_LOW = 0.15; // 총급여 5,500만 원 초과 ~ 8,000만 원 이하
 
   function floor10(v) {
-    return Math.floor(v / 10) * 10;
+    // 부동소수점 오차(예: 3000000 * 0.009 = 26999.999…)를 보정
+    return Math.floor(v / 10 + 1e-9) * 10;
+  }
+
+  function floorWon(v) {
+    return Math.floor(v + 1e-6);
   }
 
   function floor1000(v) {
@@ -163,7 +168,7 @@
 
     var useA = taxA <= taxB;
     var incomeTax = useA ? taxA : taxB;
-    var localTax = Math.floor(incomeTax * RATES.localTaxRate);
+    var localTax = floorWon(incomeTax * RATES.localTaxRate);
 
     var monthlyIncomeTax = Math.floor(incomeTax / 12);
     var monthlyLocalTax = Math.floor(localTax / 12);
@@ -216,7 +221,7 @@
       bracket = 'mid';
     }
     var cappedRent = eligible ? Math.min(annualRent, WELFARE_LIMIT) : 0;
-    var credit = eligible ? Math.floor(cappedRent * rate) : 0;
+    var credit = eligible ? floorWon(cappedRent * rate) : 0;
     return {
       grossSalary: gross,
       monthlyRent: monthlyRent,
@@ -555,9 +560,9 @@
       }
     }
     var rawFee = dealAmount * row.rate;
-    var capped = row.cap != null && rawFee > row.cap;
-    var fee = Math.floor(capped ? row.cap : rawFee);
-    var vat = Math.floor(fee * 0.1);
+    var capped = row.cap != null && rawFee > row.cap + 1e-6;
+    var fee = capped ? row.cap : floorWon(rawFee);
+    var vat = floorWon(fee * 0.1);
 
     return {
       type: type,
