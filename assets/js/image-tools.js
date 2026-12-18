@@ -480,8 +480,15 @@
         setDownload(download, null, '');
         setText('trim-after', W + ' × ' + H + ' px');
         setText('trim-removed', '0 px');
+        setText('trim-size', '-');
+        setText('trim-summary', '자를 여백이 없어 원본 그대로입니다.');
+        if (note) note.textContent = '투명(알파) 채널이 있는 PNG에서만 여백을 자동으로 감지할 수 있습니다.';
         var preview0 = $('trim-preview');
         if (preview0) preview0.src = trim.srcUrl;
+        if (trim.outUrl) {
+          URL.revokeObjectURL(trim.outUrl);
+          trim.outUrl = null;
+        }
         return;
       }
 

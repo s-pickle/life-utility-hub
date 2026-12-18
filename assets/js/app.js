@@ -432,6 +432,7 @@
         setText('jeonse-rate-out', C.formatPercent(r.rate, 2));
         setText('jeonse-cap-monthly-label', '법정 상한 적용 시 최대 월세');
         setText('jeonse-cap-monthly', C.formatWon(Math.floor(r.capMonthlyRent)));
+        setText('jeonse-annual-label', '연간 환산 월세');
         setText('jeonse-annual', C.formatWon(Math.floor(r.annualRent)) + ' / 년');
       } else if (mode === 'toJeonse') {
         setText('jeonse-main-label', '환산 전세보증금');
@@ -445,7 +446,8 @@
         var capMonthly = r.capMonthlyRent;
         var capJeonse = capMonthly > 0 ? r.monthlyDeposit + (r.monthlyRent * 12) / (r.cap / 100) : 0;
         setText('jeonse-cap-monthly', C.formatWon(Math.floor(capJeonse || 0)));
-        setText('jeonse-annual', C.formatWon(Math.floor(r.monthlyRent * 12)) + ' / 년 월세');
+        setText('jeonse-annual-label', '연간 월세 납부액');
+        setText('jeonse-annual', C.formatWon(Math.floor(r.monthlyRent * 12)) + ' / 년');
       } else {
         setText('jeonse-main-label', '전월세 전환율');
         setText('jeonse-main-value', (Math.round(r.rate * 100) / 100).toFixed(2));
@@ -456,7 +458,8 @@
         setText('jeonse-rate-out', C.formatWon(r.monthlyRent * 12));
         setText('jeonse-cap-monthly-label', '법정 상한 전환율 적용 시 최대 월세');
         setText('jeonse-cap-monthly', C.formatWon(Math.floor(r.capMonthlyRent)));
-        setText('jeonse-annual', '한국은행 기준금리 ' + r.baseRate + '% + 2%p');
+        setText('jeonse-annual-label', '법정 상한 기준');
+        setText('jeonse-annual', '기준금리 ' + r.baseRate + '% + 2%p');
       }
       setText('jeonse-cap', '연 ' + C.formatPercent(r.cap, 2) + ' (기준금리 ' + r.baseRate + '% + 2%p)');
       var badge = $('jeonse-status');
