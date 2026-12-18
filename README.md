@@ -3,8 +3,8 @@
 생활에 필요한 계산을 브라우저에서 바로 끝내는 무료 정적 웹 유틸리티 허브입니다.
 회원가입·서버 저장 없이, 계산과 이미지 변환은 모두 사용자의 브라우저 안에서만 처리됩니다.
 
-- 라이브 사이트: https://starseat.github.io/life-utility-hub/
-- 저장소: https://github.com/starseat/life-utility-hub
+- 라이브 사이트: https://starseat.github.io/pickle-life-utility-hub/
+- 저장소: https://github.com/starseat/pickle-life-utility-hub
 
 ## 카테고리와 도구
 
