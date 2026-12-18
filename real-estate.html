@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>부동산·대출 계산기 | 대출 이자·전월세 전환율·중개보수 | 생활계산소</title>
+<meta name="description" content="대출 이자 계산기(원리금균등·원금균등·만기일시 비교), 전월세 전환율 계산기(법정 상한 확인), 중개보수 상한요율 계산기를 모았습니다. 2026년 기준 계산 공식과 예시를 안내합니다.">
+<link rel="canonical" href="https://starseat.github.io/life-utility-hub/real-estate.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="생활계산소">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="부동산·대출 계산기 | 대출 이자·전월세 전환율·중개보수 | 생활계산소">
+<meta property="og:description" content="대출 이자 계산기(원리금균등·원금균등·만기일시 비교), 전월세 전환율 계산기(법정 상한 확인), 중개보수 상한요율 계산기를 모았습니다. 2026년 기준 계산 공식과 예시를 안내합니다.">
+<meta property="og:url" content="https://starseat.github.io/life-utility-hub/real-estate.html">
+<meta name="theme-color" content="#1a5cd6">
+<link rel="icon" href="./assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="./assets/css/style.css">
+<script src="./assets/js/common.js" defer></script>
+
+</head>
+<body class="" data-page="real-estate.html">
+<a class="skip-link" href="#main">본문으로 건너뛰기</a>
+<header class="site-header"><div class="container header-inner"><a class="brand" href="./index.html" aria-label="생활계산소 홈"><span class="brand-mark" aria-hidden="true">계</span><span>생활계산소<span class="brand-sub">생활 계산 도구 모음</span></span></a><button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="메뉴 열기" data-nav-toggle><span class="nav-toggle-bars" aria-hidden="true"></span></button><nav class="site-nav" id="site-nav" aria-label="주요 메뉴"><ul><li><a href="./index.html">홈</a></li><li><a href="./tax-salary.html">세금·급여</a></li><li><a href="./image-tools.html">이미지 도구</a></li><li><a href="./real-estate.html" aria-current="page">부동산·대출</a></li><li><a href="./about.html">소개</a></li></ul></nav></div></header>
+<main id="main">
+
+<nav class="breadcrumb" aria-label="현재 위치"><div class="container"><ol><li><a href="./index.html">홈</a></li><li aria-current="page">부동산·대출 계산기</li></ol></div></nav>
+
+<div class="container">
+  <header class="page-head">
+    <h1>부동산·대출 계산기</h1>
+    <p>대출 이자, 전월세 전환율, 중개보수 — 집을 구하고 계약하고 대출받을 때 꼭 확인해야 하는 돈 계산을 모았습니다.
+    세 가지 도구 모두 입력한 금액을 서버로 보내지 않고 브라우저에서 바로 계산합니다.</p>
+  </header>
+
+  <aside class="ad-slot" aria-label="광고 영역" data-ad-slot><span>AD</span></aside>
+
+  <section class="section-tight" aria-labelledby="real-tools">
+    <div class="section-head">
+      <div><h2 id="real-tools">부동산·대출 도구</h2></div>
+    </div>
+    <div class="grid grid-3">
+      <a class="tool-card" href="./loan-interest-calculator.html"><span class="tool-icon " aria-hidden="true">%</span><h3>대출 이자 계산기</h3><p>원리금균등·원금균등·만기일시상환을 비교하고 상환 스케줄을 확인합니다.</p><span class="tool-cta">이자 계산하기</span></a>
+      <a class="tool-card" href="./jeonse-conversion-calculator.html"><span class="tool-icon green" aria-hidden="true">⇄</span><h3>전월세 전환율 계산기</h3><p>전세↔월세 상호 환산과 법정 전환율 상한 준수 여부를 확인합니다.</p><span class="tool-cta">전환율 계산하기</span></a>
+      <a class="tool-card" href="./brokerage-fee-calculator.html"><span class="tool-icon amber" aria-hidden="true">복</span><h3>중개보수(복비) 계산기</h3><p>매매·전세·월세 거래의 상한요율과 한도액으로 최대 중개보수를 계산합니다.</p><span class="tool-cta">중개보수 계산하기</span></a>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="real-guide">
+    <div class="prose">
+      <h2 id="real-guide">계약 전에 확인해야 할 세 가지 숫자</h2>
+      <h3>1. 대출 이자 — 상환 방식에 따라 총 이자가 달라집니다</h3>
+      <p>같은 원금·금리·기간이라도 상환 방식에 따라 총 이자는 크게 달라집니다. 대출 3억 원, 연 4.5%, 5년(60개월)을 가정하면
+      원리금균등상환의 총 이자는 약 3,557만 원, 원금균등상환은 약 3,431만 원, 만기일시상환은 약 6,750만 원입니다.
+      원금균등이 총 이자는 가장 적지만 첫 달 상환액이 가장 크고, 만기일시는 매달 부담이 적은 대신 만기에 원금 전액을 준비해야 합니다.</p>
+
+      <h3>2. 전월세 전환율 — 법정 상한이 있습니다</h3>
+      <p>전세보증금을 월세로 바꿀 때 적용하는 비율이 전월세 전환율입니다.
+      주택임대차보호법 제7조의2와 시행령 제9조에 따라 전환율은 <strong>연 10%</strong>와 <strong>한국은행 기준금리 + 2%p</strong> 중
+      낮은 비율을 넘을 수 없습니다. 2026년 11월 26일 기준 기준금리가 3.25%이므로 상한은 5.25%입니다.
+      기준금리가 바뀌면 상한도 함께 바뀝니다.</p>
+
+      <h3>3. 중개보수 — 상한요율과 한도액이 정해져 있습니다</h3>
+      <p>주택 중개보수는 공인중개사법 시행규칙 별표 1의 상한요율과 한도액을 넘을 수 없습니다. 월세는
+      <strong>보증금 + 월세 × 100</strong>(5천만 원 미만이면 보증금 + 월세 × 70)을 거래금액으로 환산해 임대차 요율을 적용합니다.
+      부가가치세는 별도이며, 지방자치단체 조례에 따라 요율이 달라질 수 있습니다.</p>
+
+      <div class="table-wrap">
+        <table class="data">
+          <caption>주택 중개보수 상한요율 요약 (공인중개사법 시행규칙 별표 1, 2021.10.19 시행)</caption>
+          <thead><tr><th>거래금액</th><th>매매·교환</th><th>임대차(전세·월세 환산)</th></tr></thead>
+          <tbody>
+            <tr><td>5천만 원 미만</td><td>0.6% (한도 25만 원)</td><td>0.5% (한도 20만 원)</td></tr>
+            <tr><td>5천만~2억 원 미만</td><td>0.5% (한도 80만 원)</td><td>5천만~1억: 0.4% (한도 30만 원)</td></tr>
+            <tr><td>1억~2억 원 미만</td><td>0.5% (한도 80만 원)</td><td>1억~6억: 0.3%</td></tr>
+            <tr><td>2억~6억 원 미만</td><td>0.4%</td><td>0.3%</td></tr>
+            <tr><td>6억~9억 원 미만</td><td>0.4%</td><td>0.4%</td></tr>
+            <tr><td>9억~12억 원 미만</td><td>0.5%</td><td>0.4%</td></tr>
+            <tr><td>12억~15억 원 미만</td><td>0.6%</td><td>0.5%</td></tr>
+            <tr><td>15억 원 이상</td><td>0.7%</td><td>0.6%</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="hint">표는 일반적인 주택 기준이며, 주택 외 중개대상물(상가·토지 등)은 0.9% 이내에서 협의로 정합니다.</p>
+
+      <h2>부동산·대출 FAQ</h2>
+      <div class="faq">
+<details><summary>전월세 전환율은 어디서 확인할 수 있나요?</summary><div class="faq-body"><p>전월세 전환율 계산기에서 전세보증금·보증금·월세를 입력하면 직접 계산할 수 있고, 법정 상한(기준금리 + 2%p)과 비교해 초과 여부도 보여 줍니다. 한국은행 기준금리는 한국은행 홈페이지에서 최신 값을 확인하세요.</p></div></details>
+<details><summary>대출 상환 방식은 무엇을 골라야 하나요?</summary><div class="faq-body"><p>총 이자를 최소화하려면 원금균등상환이 유리하지만, 첫 달 상환액이 가장 큽니다. 매달 일정한 금액으로 계획을 세우고 싶다면 원리금균등상환, 당장의 현금 부담을 낮추고 싶다면 만기일시상환이 선택지가 됩니다. 중도상환수수료와 금리 변동 방식(고정·변동)도 함께 비교하세요.</p></div></details>
+<details><summary>중개보수를 상한보다 많이 냈는데 돌려받을 수 있나요?</summary><div class="faq-body"><p>법정 상한을 초과한 중개보수 약정은 그 초과 부분이 효력이 없습니다. 초과 지급한 금액은 반환을 요구할 수 있으니, 계약서와 영수증을 준비해 공인중개사협회나 지방자치단체에 상담하세요.</p></div></details>
+</div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="real-other">
+    <div class="section-head"><div><h2 id="real-other">다른 카테고리</h2></div></div>
+    <div class="grid grid-2">
+      <a class="cat-card" href="./tax-salary.html"><span class="cat-count">3개 도구</span><h3>세금·급여 계산기</h3><p>연봉 실수령액, 월세 세액공제, 퇴직금 — 월급과 연말정산에 필요한 세금 계산을 모았습니다.</p><ul><li><a href="./salary-calculator.html">연봉 실수령액 계산기</a></li><li><a href="./rent-tax-credit.html">월세 세액공제 계산기</a></li><li><a href="./severance-calculator.html">퇴직금 계산기</a></li></ul></a>
+      <a class="cat-card" href="./image-tools.html"><span class="cat-count">이미지 도구 3종</span><h3>이미지·PDF 도구</h3><p>이미지 압축·리사이즈, 포맷 변환, 투명 PNG 여백 자르기 — 브라우저 안에서만 처리합니다.</p><ul><li><a href="./image-tools.html">이미지 도구 3종</a></li></ul></a>
+    </div>
+  </section>
+</div>
+
+</main>
+<footer class="site-footer"><div class="container footer-grid"><div><p class="footer-brand">생활계산소</p><p>세금·급여, 이미지, 부동산·대출에 필요한 계산을 브라우저에서 바로 씁니다. 입력한 금액과 이미지는 서버로 전송되지 않습니다.</p></div><div><h2>도구</h2><ul><li><a href="./salary-calculator.html">연봉 실수령액 계산기</a></li><li><a href="./rent-tax-credit.html">월세 세액공제 계산기</a></li><li><a href="./severance-calculator.html">퇴직금 계산기</a></li><li><a href="./image-tools.html">이미지 도구 3종</a></li><li><a href="./loan-interest-calculator.html">대출 이자 계산기</a></li><li><a href="./jeonse-conversion-calculator.html">전월세 전환율 계산기</a></li><li><a href="./brokerage-fee-calculator.html">중개보수(복비) 계산기</a></li></ul></div><div><h2>사이트 안내</h2><ul><li><a href="./about.html">서비스 소개</a></li><li><a href="./contact.html">문의하기</a></li><li><a href="./privacy.html">개인정보처리방침</a></li><li><a href="./terms.html">이용약관 및 면책</a></li></ul></div></div><div class="container footer-bottom"><p>© <span data-year>2026</span> 생활계산소. 이 사이트의 계산 결과는 참고용 정보이며 법률·세무·금융 자문이 아닙니다.</p><p>계산 기준: 2026년 4대보험 요율 및 관계 법령 · 최종 확인 2026년 12월</p></div></footer>
+</body>
+</html>

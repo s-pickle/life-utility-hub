@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://starseat.github.io/life-utility-hub/sitemap.xml
