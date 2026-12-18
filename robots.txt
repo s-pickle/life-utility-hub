@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://starseat.github.io/pickle-life-utility-hub/sitemap.xml
+Sitemap: https://s-pickle.github.io/life-utility-hub/sitemap.xml
